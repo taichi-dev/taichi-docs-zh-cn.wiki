@@ -1,4 +1,4 @@
-# Makefile 执行 sphinx-intl 时显示 no such file
+## Makefile 执行 sphinx-intl 时显示 no such file
 似乎是 venv 的问题。用文本编辑器打开``.venvs/taichi-docs-zh-cn/bin/sphinx-intl``查看，文件应该是这样的：
 ```python
 #!"/path/to/taichi-docs-zh-cn/.venvs/taichi-docs-zh-cn/bin/python3"
